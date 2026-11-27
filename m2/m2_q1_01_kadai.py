@@ -2,7 +2,6 @@ from math import sqrt
 print(sqrt(81))
 
 
-
 '''課題文
 
 平方根を計算する関数は sqrt() で、math モジュールにあります。
